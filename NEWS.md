@@ -1,3 +1,7 @@
+# contextoMX 0.5.2
+
+* Cambia la licencia de MIT a AGPL-3. Para productos cerrados hay licencia comercial con el autor, y los nombres y logos no van incluidos: ver COMERCIAL.md.
+
 # contextoMX 0.5.1
 
 * El nombre lleva MX en mayúsculas: ahora es `library(contextoMX)`, antes `library(contextomx)`. Las funciones son las mismas.

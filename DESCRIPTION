@@ -1,6 +1,6 @@
 Package: contextoMX
 Title: Variables de Contexto Limpias para Municipios de México
-Version: 0.5.1
+Version: 0.5.2
 Authors@R:
     person("Miguel Ángel", "Martínez Ríos", , "p42538@correo.uia.mx", role = c("aut", "cre", "cph"),
            comment = c(ORCID = "0000-0002-6101-4663"))
@@ -18,7 +18,7 @@ Description: Reúne en una sola tabla variables de población, vivienda,
     y mapas listos para
     publicar en redes sociales. Descarga el Censo 2020 por AGEB y por manzana
     urbana de cualquier estado, con sus polígonos.
-License: MIT + file LICENSE
+License: AGPL-3
 Language: es
 URL: https://github.com/MiguelMarRios/contextoMX
 BugReports: https://github.com/MiguelMarRios/contextoMX/issues
