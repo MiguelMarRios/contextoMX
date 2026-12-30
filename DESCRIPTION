@@ -1,0 +1,35 @@
+Package: contextoMX
+Title: Variables de Contexto Limpias para Municipios de México
+Version: 0.5.1
+Authors@R:
+    person("Miguel Ángel", "Martínez Ríos", , "p42538@correo.uia.mx", role = c("aut", "cre", "cph"),
+           comment = c(ORCID = "0000-0002-6101-4663"))
+Description: Reúne en una sola tabla variables de población, vivienda,
+    entorno urbano, servicios, espacios culturales, traslados al trabajo y
+    marginación para los 2,469 municipios del país, con un nivel por AGEB
+    urbana para la Ciudad de México y el Estado de México y una tabla de
+    flujos de trabajo entre municipios. Las toma del Censo de Población y
+    Vivienda 2020, del Directorio
+    Estadístico Nacional de Unidades Económicas, del Marco Geoestadístico del
+    INEGI y del índice de marginación del CONAPO. Cada variable está calculada
+    al nivel adecuado, documentada con su fuente y su método, y lista para
+    unirse a encuestas de hogares o a mapas. Incluye las cifras municipales
+    de la Encuesta Intercensal 2025 con su precisión, la comparación con 2020
+    y mapas listos para
+    publicar en redes sociales. Descarga el Censo 2020 por AGEB y por manzana
+    urbana de cualquier estado, con sus polígonos.
+License: MIT + file LICENSE
+Language: es
+URL: https://github.com/MiguelMarRios/contextoMX
+BugReports: https://github.com/MiguelMarRios/contextoMX/issues
+Depends: R (>= 4.1.0)
+Imports: cli (>= 3.4.0), grDevices, stats, territorioMX (>= 0.2.1), utils
+Suggests: data.table, ggplot2 (>= 3.5.0), knitr, rmarkdown, sf, testthat (>= 3.0.0), withr
+VignetteBuilder: knitr
+Remotes: MiguelMarRios/territorioMX
+Encoding: UTF-8
+LazyData: true
+LazyDataCompression: xz
+Config/testthat/edition: 3
+Roxygen: list(markdown = TRUE)
+Config/roxygen2/version: 8.1.0

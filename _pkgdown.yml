@@ -1,0 +1,22 @@
+url: https://miguelmarrios.github.io/contextoMX/
+lang: es
+template:
+  bootstrap: 5
+  bslib:
+    bg: "#FFFFFF"
+    fg: "#2F3A33"
+    primary: "#8A4B2E"
+    navbar-bg: "#8A4B2E"
+    base_font: {google: "Source Sans 3"}
+    heading_font: {google: "Source Serif 4"}
+reference:
+- title: Obtener y unir contexto
+  contents: [obtener_contexto, completar_contexto, catalogo_variables, comparar_anios, comparar_niveles]
+- title: AGEB y manzanas de todo el país
+  contents: [censo_local, poligonos_locales, mapa_local]
+- title: Flujos entre municipios
+  contents: [obtener_flujos, mapa_flujos]
+- title: Mapas para publicar
+  contents: [mapa_rapido, guardar_mapa, guardar_para_creador]
+- title: Datos
+  contents: [contexto_municipal, contexto_municipal_2025, precision_2025, municipios_geo, flujos_trabajo, contexto_ageb, ageb_geo]

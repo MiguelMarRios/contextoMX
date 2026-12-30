@@ -1,0 +1,64 @@
+---
+title: "De una tabla a un mapa"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{De una tabla a un mapa}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+```{r, include = FALSE}
+knitr::opts_chunk$set(collapse = TRUE, comment = "#>", fig.width = 6.5, fig.height = 5.4, dpi = 96)
+options(cli.unicode = TRUE)
+grafica <- requireNamespace("ggplot2", quietly = TRUE) && requireNamespace("sf", quietly = TRUE)
+```
+
+Tienes una tabla con municipios y quieres saber cómo es cada lugar, si ha cambiado y verlo en un mapa. Éste es el camino completo.
+
+```{r}
+library(contextoMX)
+```
+
+## 1. Elegir la variable
+
+```{r}
+v <- catalogo_variables("vivienda", anio = 2025)
+v[, c("variable", "descripcion", "unidad")]
+```
+
+El catálogo dice también el método y la fuente de cada una. Conviene leerlos: "agua entubada" y "agua entubada dentro de la vivienda" no miden lo mismo.
+
+## 2. Pegarla a tus datos
+
+```{r}
+encuesta <- data.frame(municipio = c("Toluca", "LERMA", "San Mateo Atenco", "Almoloya del Rio"),
+                       entidad = "Edomex", casos = c(80, 35, 28, 15))
+completar_contexto(encuesta, variables = "pct_viv_agua_dentro", anio = 2025)
+```
+
+## 3. Preguntar si cambió
+
+El Censo no publicó el agua *dentro de la vivienda* de la misma forma, así que aquí se compara la entubada, que sí se mide igual en los dos años; si pides una que no, la función se detiene. Además, la cifra de 2020 es un censo y la de 2025, una encuesta. Una diferencia chica puede ser sólo error de muestreo; `significativo` lo dice.
+
+```{r}
+x <- comparar_anios("pct_viv_agua_entubada", "Edomex", mensajes = FALSE)
+table(x$significativo)
+head(x[x$significativo %in% TRUE, c("nombre_municipio", "y2020", "y2025", "cambio")], 4)
+```
+
+## 4. Hacer el mapa
+
+```{r, eval = grafica}
+mapa_rapido("pct_viv_agua_dentro", "Edomex", paleta = "agua", anio = 2025)
+```
+
+Con `guardar_mapa()` sale en el tamaño de cada red social. Si quieres moverle con el ratón (tipografía, mapa de calles, clústeres, cuadrícula), guárdalo para el creador de mapas y ábrelo ahí:
+
+```{r}
+f <- guardar_para_creador(x, file.path(tempdir(), "cambio_agua"))
+```
+
+## Qué cuidar
+
+- Una relación entre municipios no es una relación entre personas. `comparar_niveles()` ajusta el mismo modelo en municipios y en AGEB para ver si el resultado depende de la escala.
+- En 2025, los municipios con coeficiente de variación mayor a 30 % salen en gris en los mapas. No los rellenes.
