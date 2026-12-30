@@ -39,5 +39,5 @@ La ruta del archivo, de forma invisible.
 ``` r
 f <- tempfile(fileext = ".png")
 guardar_mapa(mapa_rapido("densidad", estado = "CDMX"), f, "cuadrado")
-#> ✔ Guardé /tmp/Rtmpy2F8EL/file1de948244a3e.png (1080 × 1080 px).
+#> ✔ Guardé /tmp/RtmpHw0U0Y/file1d1f2eb20412.png (1080 × 1080 px).
 ```

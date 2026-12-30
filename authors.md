@@ -11,13 +11,13 @@ Source:
 [`inst/CITATION`](https://github.com/MiguelMarRios/contextoMX/blob/main/inst/CITATION)
 
 Martínez Ríos M (2026). *contextoMX: Variables de contexto limpias para
-municipios de México*. Paquete de R, versión 0.5.1,
+municipios de México*. Paquete de R, versión 0.5.2,
 <https://github.com/MiguelMarRios/contextoMX>.
 
     @Manual{,
       title = {contextoMX: Variables de contexto limpias para municipios de México},
       author = {Miguel Ángel {Martínez Ríos}},
       year = {2026},
-      note = {Paquete de R, versión 0.5.1},
+      note = {Paquete de R, versión 0.5.2},
       url = {https://github.com/MiguelMarRios/contextoMX},
     }

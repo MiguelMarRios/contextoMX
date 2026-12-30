@@ -46,7 +46,7 @@ y con las estimaciones por estado o municipio de
 ``` r
 x <- obtener_contexto("Oaxaca", variables = "pct_viv_internet", mensajes = FALSE)
 f <- guardar_para_creador(x, tempfile("internet_oaxaca"))
-#> ✔ Guardé 570 filas en /tmp/Rtmpy2F8EL/internet_oaxaca1de9298137cf.csv: se une
+#> ✔ Guardé 570 filas en /tmp/RtmpHw0U0Y/internet_oaxaca1d1f26d61b07.csv: se une
 #>   por municipio.
 #> ℹ Ábrelo en el creador de mapas con Abrir archivo, o arrástralo al mapa.
 readLines(f, 3)

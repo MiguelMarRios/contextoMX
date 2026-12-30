@@ -108,7 +108,7 @@ creador de mapas y ábrelo ahí:
 ``` r
 
 f <- guardar_para_creador(x, file.path(tempdir(), "cambio_agua"))
-#> ✔ Guardé 125 filas en /tmp/RtmpnooAiN/cambio_agua.csv: se une por municipio.
+#> ✔ Guardé 125 filas en /tmp/RtmpgrZQMd/cambio_agua.csv: se une por municipio.
 #> ℹ Ábrelo en el creador de mapas con Abrir archivo, o arrástralo al mapa.
 ```
 
